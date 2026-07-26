@@ -1,0 +1,16 @@
+ ReadVarsESO
+ processing:runs\rule_based_iteration_06\in.rvi
+ input file:runs\rule_based_iteration_06\eplusout.eso
+ output file:runs\rule_based_iteration_06\eplusout.csv
+ getting all vars from:runs\rule_based_iteration_06\eplusout.eso
+  number variables requested for output=          93
+ ReadVars Run Time=00hr 00min  0.33sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:runs\rule_based_iteration_06\in.mvi
+ input file:runs\rule_based_iteration_06\eplusout.mtr
+ output file:runs\rule_based_iteration_06\eplusmtr.csv
+ getting all vars from:runs\rule_based_iteration_06\eplusout.mtr
+  number variables requested for output=          36
+ ReadVars Run Time=00hr 00min  0.09sec
+ ReadVarsESO program completed successfully.

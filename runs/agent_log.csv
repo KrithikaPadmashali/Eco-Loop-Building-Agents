@@ -1,0 +1,5 @@
+iteration,tool_calls,heating_sp,cooling_sp,total_kwh,min_comfort_percent,agent_note
+1,0,,,,,"ronics
+{""name"": ""run_simulation"", ""arguments"": {}}"
+1,0,,,,,"ronics
+{""name"": ""run_simulation"", ""arguments"": {}}"

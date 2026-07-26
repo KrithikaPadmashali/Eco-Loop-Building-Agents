@@ -1,0 +1,24 @@
+ ReadVarsESO
+ processing:runs\agent_iteration_01\in.rvi
+ input file:runs\agent_iteration_01\eplusout.eso
+ output file:runs\agent_iteration_01\eplusout.csv
+ getting all vars from:runs\agent_iteration_01\eplusout.eso
+  number variables requested for output=          93
+ ReadVars Run Time=00hr 00min  0.56sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:runs\baseline_iteration_01\in.rvi
+ input file:runs\baseline_iteration_01\eplusout.eso
+ output file:runs\baseline_iteration_01\eplusout.csv
+ getting all vars from:runs\baseline_iteration_01\eplusout.eso
+  number variables requested for output=          93
+ ReadVars Run Time=00hr 00min  0.33sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:runs\baseline_iteration_01\in.mvi
+ input file:runs\baseline_iteration_01\eplusout.mtr
+ output file:runs\baseline_iteration_01\eplusmtr.csv
+ getting all vars from:runs\baseline_iteration_01\eplusout.mtr
+  number variables requested for output=          36
+ ReadVars Run Time=00hr 00min  0.09sec
+ ReadVarsESO program completed successfully.

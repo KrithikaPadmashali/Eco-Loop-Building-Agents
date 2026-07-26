@@ -1,0 +1,16 @@
+ ReadVarsESO
+ processing:models\controlled_25C.rvi
+ input file:controlled_output\eplusout.eso
+ output file:controlled_output\eplusout.csv
+ getting all vars from:controlled_output\eplusout.eso
+  number variables requested for output=          92
+ ReadVars Run Time=00hr 00min  0.39sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:models\controlled_25C.mvi
+ input file:controlled_output\eplusout.mtr
+ output file:controlled_output\eplusmtr.csv
+ getting all vars from:controlled_output\eplusout.mtr
+  number variables requested for output=          36
+ ReadVars Run Time=00hr 00min  0.11sec
+ ReadVarsESO program completed successfully.
